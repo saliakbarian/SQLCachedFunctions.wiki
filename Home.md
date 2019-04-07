@@ -5,7 +5,7 @@ Performance Enhanced T-SQL Functions using Cache in SQL Server
 توابع با سرعت اجرای بالا با کمک cache در SQL Server به زبان T-SQL
 </p>
 
-SQL-Cached-Functions is a repository of some useful T-SQL functions, along with the enhanced version of them using caches. The caches are implemented by memory optimized tables in SQL Server, and that's why you have to use SQL Server 2014 or later.
+SQL-Cached-Functions is a repository of some useful T-SQL functions, along with the enhanced versions of them using caches. The caches are implemented by memory optimized tables in SQL Server, and that's why you have to use SQL Server 2014 or later.
 
 The functions currently implemented are:
 
